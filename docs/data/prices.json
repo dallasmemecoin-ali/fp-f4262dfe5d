@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-01T15:10:43+00:00",
+ "collected_at": "2026-12-01T17:56:59+00:00",
  "rate": {
-  "usd_try": 50.8376,
+  "usd_try": 50.8326,
   "source": "Truncgil Finans",
-  "at": "2026-12-01T15:11:35+00:00"
+  "at": "2026-12-01T17:57:59+00:00"
  },
  "models": [
   {
@@ -21,7 +21,7 @@
      "price_try": 642.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -30,10 +30,10 @@
      "seller": "",
      "title": "eSUN PLA Basic Siyah Filament 1.75mm 1 Kg",
      "url": "https://3dcim.com/esun-pla-basic-siyah-filament",
-     "price_try": 647.42,
+     "price_try": 643.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -45,7 +45,7 @@
      "price_try": 648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -57,7 +57,7 @@
      "price_try": 739.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -77,7 +77,7 @@
      "price_try": 642.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -86,10 +86,10 @@
      "seller": "",
      "title": "eSUN PLA Basic Beyaz Filament 1.75mm 1 Kg",
      "url": "https://3dcim.com/esun-pla-basic-beyaz-filament",
-     "price_try": 647.42,
+     "price_try": 643.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -101,7 +101,7 @@
      "price_try": 648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -113,7 +113,7 @@
      "price_try": 739.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -133,7 +133,7 @@
      "price_try": 685.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -145,7 +145,7 @@
      "price_try": 734.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -154,10 +154,10 @@
      "seller": "",
      "title": "eSUN PETG Basıc  Siyah Filament 1.75mm 1kg",
      "url": "https://3dcim.com/esun-petg-basic-siyah-filament-1.75mm-1kg-3137",
-     "price_try": 736.76,
+     "price_try": 737.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -169,7 +169,7 @@
      "price_try": 853.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -178,10 +178,10 @@
      "seller": "",
      "title": "eSUN PETG Siyah Filament 1.75mm 1kg",
      "url": "https://3dcim.com/esun-petg-3d-filament-siyah",
-     "price_try": 853.62,
+     "price_try": 854.08,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -201,7 +201,7 @@
      "price_try": 685.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -213,7 +213,7 @@
      "price_try": 734.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -222,10 +222,10 @@
      "seller": "",
      "title": "eSUN PETG Basıc Beyaz Filament 1.75mm 1kg",
      "url": "https://3dcim.com/esun-petg-basic-beyaz-filament-1.75mm-1kg-3168",
-     "price_try": 736.76,
+     "price_try": 737.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -234,10 +234,10 @@
      "seller": "",
      "title": "eSUN PETG Beyaz Filament 1.75mm 1kg",
      "url": "https://3dcim.com/esun-petg-3d-filament-beyaz",
-     "price_try": 853.62,
+     "price_try": 854.08,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -249,7 +249,7 @@
      "price_try": 1020.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -269,7 +269,7 @@
      "price_try": 540.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -281,7 +281,7 @@
      "price_try": 610.06,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -293,7 +293,7 @@
      "price_try": 480.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -305,7 +305,7 @@
      "price_try": 499.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -317,7 +317,7 @@
      "price_try": 579.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -337,7 +337,7 @@
      "price_try": 540.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -349,7 +349,7 @@
      "price_try": 559.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -361,7 +361,7 @@
      "price_try": 480.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -370,10 +370,10 @@
      "seller": "",
      "title": "ELEGOO PLA  Filament Beyaz",
      "url": "https://3dcim.com/elegoo-pla-filament-beyaz-2456",
-     "price_try": 604.65,
+     "price_try": 604.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -385,7 +385,7 @@
      "price_try": 610.06,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -405,19 +405,7 @@
      "price_try": 610.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
-     "stale": false
-    },
-    {
-     "store": "3DCim",
-     "store_id": "3dcim",
-     "seller": "",
-     "title": "SUNLU PLA Black Filament 1.75mm 1 Kg",
-     "url": "https://3dcim.com/sunlu-pla-black-filament-1.75mm-1-kg-3414",
-     "price_try": 655.47,
-     "status": "in_stock",
-     "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -437,19 +425,7 @@
      "price_try": 610.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
-     "stale": false
-    },
-    {
-     "store": "3DCim",
-     "store_id": "3dcim",
-     "seller": "",
-     "title": "SUNLU PLA Bone White Filament 1.75mm 1 Kg",
-     "url": "https://3dcim.com/sunlu-pla-bone-white-filament-1.75mm-1-kg-3417",
-     "price_try": 655.47,
-     "status": "in_stock",
-     "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -469,7 +445,7 @@
      "price_try": 648.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -481,7 +457,7 @@
      "price_try": 813.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -501,7 +477,7 @@
      "price_try": 648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -513,7 +489,7 @@
      "price_try": 813.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -533,7 +509,7 @@
      "price_try": 712.8,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -553,7 +529,7 @@
      "price_try": 712.8,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -565,7 +541,7 @@
      "price_try": 857.27,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -582,10 +558,10 @@
      "seller": "",
      "title": "Creality CR PLA Siyah Filament 1.75mm 1kg",
      "url": "https://3dcim.com/creality-cr-pla-siyah",
-     "price_try": 802.16,
+     "price_try": 802.59,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -597,7 +573,7 @@
      "price_try": 612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -609,7 +585,7 @@
      "price_try": 645.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -621,7 +597,7 @@
      "price_try": 720.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -638,10 +614,10 @@
      "seller": "",
      "title": "Creality CR PLA Ivory Beyaz Filament 1.75mm 1kg",
      "url": "https://3dcim.com/creality-cr-pla-filament-ivory-beyaz",
-     "price_try": 802.16,
+     "price_try": 802.59,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -653,7 +629,7 @@
      "price_try": 612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -665,7 +641,7 @@
      "price_try": 645.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -677,7 +653,7 @@
      "price_try": 720.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -697,7 +673,7 @@
      "price_try": 534.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -706,10 +682,10 @@
      "seller": "",
      "title": "Creality Soleyin Basic PETG Black Filament 1.75mm 1 Kg",
      "url": "https://3dcim.com/creality-soleyin-basic-petg-black-filament",
-     "price_try": 554.06,
+     "price_try": 554.36,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -721,7 +697,7 @@
      "price_try": 480.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -733,7 +709,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -745,7 +721,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -757,7 +733,7 @@
      "price_try": 624.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -769,7 +745,7 @@
      "price_try": 673.2,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -789,7 +765,7 @@
      "price_try": 519.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -801,7 +777,7 @@
      "price_try": 480.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -810,10 +786,10 @@
      "seller": "",
      "title": "Creality Soleyin Basic PETG White Filament 1.75mm 1 Kg",
      "url": "https://3dcim.com/creality-soleyin-basic-petg-white-filament",
-     "price_try": 554.06,
+     "price_try": 554.36,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -825,7 +801,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -837,7 +813,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -846,10 +822,10 @@
      "seller": "",
      "title": "Creality CR PETG Beyaz Filament 1.75mm 1kg",
      "url": "https://3dcim.com/creality-cr-petg-beyaz",
-     "price_try": 619.85,
+     "price_try": 620.18,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -861,7 +837,7 @@
      "price_try": 624.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -873,7 +849,7 @@
      "price_try": 673.2,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -893,7 +869,7 @@
      "price_try": 979.2,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -902,10 +878,10 @@
      "seller": "",
      "title": "Bambu Lab PLA Basic Siyah Filament 1.75mm 1kg – Makaralı",
      "url": "https://3dcim.com/bambu-lab-pla-basic-siyah-filament-1.75mm-1kg-2752",
-     "price_try": 993.36,
+     "price_try": 993.88,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -917,7 +893,7 @@
      "price_try": 1000.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -929,7 +905,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -941,7 +917,7 @@
      "price_try": 1073.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -950,10 +926,10 @@
      "seller": "",
      "title": "Bambu PLA Basic Black With Bambu Reusable Spoo(makaralı)",
      "url": "https://3dcim.com/bambu-pla-basic-black-with-bambu-reusable-spoomakarali-2416",
-     "price_try": 1130.54,
+     "price_try": 1131.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -973,7 +949,7 @@
      "price_try": 760.57,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -985,7 +961,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -994,10 +970,10 @@
      "seller": "",
      "title": "Bambu PLA Basic Siyah 1.75mm 1 Kg (Makarasız)",
      "url": "https://3dcim.com/bambu-pla-basic-siyah-1.75mm-1-kg-2284",
-     "price_try": 1130.54,
+     "price_try": 1131.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1009,7 +985,7 @@
      "price_try": 1160.71,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -1026,10 +1002,10 @@
      "seller": "",
      "title": "Bambu Lab PLA Basic Jade Beyaz Filament 1.75mm 1kg – Makaralı",
      "url": "https://3dcim.com/bambu-lab-pla-basic-jade-beyaz-filament-1.75mm-1kg-2753",
-     "price_try": 993.36,
+     "price_try": 993.88,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1041,7 +1017,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1053,7 +1029,7 @@
      "price_try": 1073.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -1073,7 +1049,7 @@
      "price_try": 760.57,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1085,7 +1061,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -1105,7 +1081,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1114,10 +1090,10 @@
      "seller": "",
      "title": "Bambu Lab PETG Basic Siyah Filament 1.75mm 1kg – Makaralı",
      "url": "https://3dcim.com/petg-basic-black",
-     "price_try": 975.57,
+     "price_try": 976.09,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1129,7 +1105,7 @@
      "price_try": 1151.36,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -1149,7 +1125,7 @@
      "price_try": 760.57,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1161,7 +1137,7 @@
      "price_try": 947.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1173,7 +1149,7 @@
      "price_try": 1028.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -1193,7 +1169,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1202,10 +1178,10 @@
      "seller": "",
      "title": "Bambu Lab PETG Basic Beyaz Filament 1.75mm 1kg – Makaralı",
      "url": "https://3dcim.com/bambu-lab-petg-basic-beyaz-filament-1.75mm-1kg-makarali-3317",
-     "price_try": 975.57,
+     "price_try": 976.09,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1217,7 +1193,7 @@
      "price_try": 1151.36,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -1237,7 +1213,7 @@
      "price_try": 760.57,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1249,7 +1225,7 @@
      "price_try": 947.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     },
     {
@@ -1261,7 +1237,7 @@
      "price_try": 1028.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-01T15:10:43+00:00",
+     "checked_at": "2026-12-01T17:56:59+00:00",
      "stale": false
     }
    ]
@@ -1275,7 +1251,7 @@
    },
    {
     "name": "3DCim",
-    "offers": 21
+    "offers": 19
    },
    {
     "name": "Depo3D",
