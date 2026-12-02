@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-02T01:59:36+00:00",
+ "collected_at": "2026-12-02T04:18:56+00:00",
  "rate": {
-  "usd_try": 50.8621,
+  "usd_try": 50.8614,
   "source": "Truncgil Finans",
-  "at": "2026-12-02T02:00:24+00:00"
+  "at": "2026-12-02T04:19:48+00:00"
  },
  "models": [
   {
@@ -21,7 +21,7 @@
      "price_try": 642.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -33,7 +33,7 @@
      "price_try": 643.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -45,7 +45,7 @@
      "price_try": 648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -57,7 +57,7 @@
      "price_try": 739.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -77,7 +77,7 @@
      "price_try": 642.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -89,7 +89,7 @@
      "price_try": 643.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -101,7 +101,7 @@
      "price_try": 648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -113,7 +113,7 @@
      "price_try": 739.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -133,7 +133,7 @@
      "price_try": 687.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -145,7 +145,7 @@
      "price_try": 734.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -157,7 +157,7 @@
      "price_try": 737.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -169,7 +169,7 @@
      "price_try": 853.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -181,7 +181,7 @@
      "price_try": 854.08,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -201,7 +201,7 @@
      "price_try": 687.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -213,7 +213,7 @@
      "price_try": 734.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -225,7 +225,7 @@
      "price_try": 737.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -237,7 +237,7 @@
      "price_try": 854.08,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -249,7 +249,7 @@
      "price_try": 1020.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -269,7 +269,7 @@
      "price_try": 540.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -281,7 +281,7 @@
      "price_try": 610.06,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -293,7 +293,7 @@
      "price_try": 480.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -305,7 +305,7 @@
      "price_try": 499.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -317,7 +317,7 @@
      "price_try": 579.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -337,7 +337,7 @@
      "price_try": 540.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -349,7 +349,7 @@
      "price_try": 559.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -361,7 +361,7 @@
      "price_try": 480.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -373,7 +373,7 @@
      "price_try": 604.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -385,7 +385,7 @@
      "price_try": 610.06,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -405,7 +405,7 @@
      "price_try": 610.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -425,7 +425,7 @@
      "price_try": 610.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -445,7 +445,7 @@
      "price_try": 648.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -457,7 +457,7 @@
      "price_try": 813.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -477,7 +477,7 @@
      "price_try": 648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -489,7 +489,7 @@
      "price_try": 813.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -509,7 +509,7 @@
      "price_try": 712.8,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -529,7 +529,7 @@
      "price_try": 712.8,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -541,7 +541,7 @@
      "price_try": 857.27,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -561,7 +561,7 @@
      "price_try": 802.59,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -573,7 +573,7 @@
      "price_try": 612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -585,7 +585,7 @@
      "price_try": 645.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -597,7 +597,7 @@
      "price_try": 720.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -617,7 +617,7 @@
      "price_try": 802.59,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -629,7 +629,7 @@
      "price_try": 612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -641,7 +641,7 @@
      "price_try": 645.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -653,7 +653,7 @@
      "price_try": 720.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -673,7 +673,7 @@
      "price_try": 529.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -685,7 +685,7 @@
      "price_try": 534.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -697,7 +697,7 @@
      "price_try": 480.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -709,7 +709,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -721,7 +721,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -733,7 +733,7 @@
      "price_try": 624.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -745,7 +745,7 @@
      "price_try": 673.2,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -765,7 +765,7 @@
      "price_try": 519.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -777,7 +777,7 @@
      "price_try": 480.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -789,7 +789,7 @@
      "price_try": 554.36,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -801,7 +801,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -813,7 +813,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -825,7 +825,7 @@
      "price_try": 620.18,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -837,7 +837,7 @@
      "price_try": 624.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -849,7 +849,7 @@
      "price_try": 673.2,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -869,7 +869,7 @@
      "price_try": 979.2,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -881,7 +881,7 @@
      "price_try": 993.88,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -893,7 +893,7 @@
      "price_try": 1002.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -905,7 +905,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -917,7 +917,7 @@
      "price_try": 1073.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -929,7 +929,7 @@
      "price_try": 1131.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -949,7 +949,7 @@
      "price_try": 760.57,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -961,7 +961,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -973,7 +973,7 @@
      "price_try": 1131.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -985,7 +985,7 @@
      "price_try": 1160.71,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -1005,7 +1005,7 @@
      "price_try": 993.88,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1017,7 +1017,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1029,7 +1029,7 @@
      "price_try": 1073.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -1049,7 +1049,7 @@
      "price_try": 760.57,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1061,7 +1061,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -1081,7 +1081,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1093,7 +1093,7 @@
      "price_try": 976.09,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1105,7 +1105,7 @@
      "price_try": 1151.36,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -1125,7 +1125,7 @@
      "price_try": 760.57,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1137,7 +1137,7 @@
      "price_try": 947.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1149,7 +1149,7 @@
      "price_try": 1028.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -1169,7 +1169,7 @@
      "price_try": 894.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1181,7 +1181,7 @@
      "price_try": 976.09,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1193,7 +1193,7 @@
      "price_try": 1151.36,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
@@ -1213,7 +1213,7 @@
      "price_try": 760.57,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1225,7 +1225,7 @@
      "price_try": 947.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     },
     {
@@ -1237,7 +1237,7 @@
      "price_try": 1028.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-02T01:59:36+00:00",
+     "checked_at": "2026-12-02T04:18:56+00:00",
      "stale": false
     }
    ]
