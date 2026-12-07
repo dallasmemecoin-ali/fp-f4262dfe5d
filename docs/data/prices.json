@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-07T13:17:32+00:00",
+ "collected_at": "2026-12-07T15:04:23+00:00",
  "rate": {
-  "usd_try": 51.0217,
+  "usd_try": 51.0156,
   "source": "Truncgil Finans",
-  "at": "2026-12-07T13:20:07+00:00"
+  "at": "2026-12-07T15:09:25+00:00"
  },
  "models": [
   {
@@ -21,7 +21,7 @@
      "price_try": 642.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -33,7 +33,7 @@
      "price_try": 645.65,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -45,7 +45,7 @@
      "price_try": 649.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -57,7 +57,7 @@
      "price_try": 739.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -78,7 +78,7 @@
      "status": "in_stock",
      "note": "",
      "checked_at": "2026-12-07T13:17:32+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "3DCim",
@@ -89,7 +89,7 @@
      "price_try": 645.65,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -101,7 +101,7 @@
      "price_try": 649.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -113,7 +113,7 @@
      "price_try": 739.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -125,7 +125,7 @@
      "price_try": 645.65,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -145,7 +145,7 @@
      "price_try": 687.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -158,7 +158,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-07T13:17:32+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "3DCim",
@@ -169,7 +169,7 @@
      "price_try": 739.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -181,7 +181,7 @@
      "price_try": 855.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -193,7 +193,7 @@
      "price_try": 857.14,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -213,7 +213,7 @@
      "price_try": 687.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -226,7 +226,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-07T13:17:32+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "3DCim",
@@ -237,7 +237,7 @@
      "price_try": 739.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -249,7 +249,7 @@
      "price_try": 857.14,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -261,7 +261,7 @@
      "price_try": 1021.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -281,7 +281,7 @@
      "price_try": 585.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -290,10 +290,10 @@
      "seller": "",
      "title": "ELEGOO PLA Filament Black 1Kg",
      "url": "https://www.3dteknomarket.com/products/elegoo-pla-filament-black-1kg",
-     "price_try": 610.8,
+     "price_try": 612.25,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -305,7 +305,7 @@
      "price_try": 489.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -317,7 +317,7 @@
      "price_try": 499.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -329,7 +329,7 @@
      "price_try": 580.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -349,7 +349,7 @@
      "price_try": 559.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -361,7 +361,7 @@
      "price_try": 585.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -373,7 +373,7 @@
      "price_try": 489.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -385,7 +385,7 @@
      "price_try": 607.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -394,10 +394,10 @@
      "seller": "",
      "title": "ELEGOO PLA Filament White 1Kg",
      "url": "https://www.3dteknomarket.com/products/elegoo-pla-filament-white-1kg",
-     "price_try": 610.8,
+     "price_try": 612.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -417,7 +417,7 @@
      "price_try": 643.61,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -437,7 +437,19 @@
      "price_try": 643.61,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
+     "stale": false
+    },
+    {
+     "store": "Robolink Market",
+     "store_id": "robolinkmarket",
+     "seller": "",
+     "title": "Sunlu PLA Filament White 1.75mm 1000gr",
+     "url": "https://www.robolinkmarket.com/sunlu-pla-filament-white-175mm-1000gr",
+     "price_try": 649.5,
+     "status": "out_of_stock",
+     "note": "",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -457,7 +469,7 @@
      "price_try": 648.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -469,7 +481,7 @@
      "price_try": 813.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -489,7 +501,7 @@
      "price_try": 648.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -501,7 +513,7 @@
      "price_try": 813.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -521,7 +533,7 @@
      "price_try": 712.8,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -541,7 +553,7 @@
      "price_try": 712.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -553,7 +565,7 @@
      "price_try": 857.27,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -573,7 +585,7 @@
      "price_try": 805.47,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -585,7 +597,7 @@
      "price_try": 612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -597,7 +609,7 @@
      "price_try": 645.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -609,7 +621,7 @@
      "price_try": 734.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -629,7 +641,7 @@
      "price_try": 734.4,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -641,7 +653,7 @@
      "price_try": 805.47,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -654,7 +666,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-07T13:17:32+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "Matersan",
@@ -665,7 +677,7 @@
      "price_try": 645.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -685,7 +697,7 @@
      "price_try": 530.9,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -697,7 +709,7 @@
      "price_try": 534.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -709,7 +721,7 @@
      "price_try": 489.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -721,7 +733,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -733,7 +745,7 @@
      "price_try": 612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -745,7 +757,7 @@
      "price_try": 624.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -757,7 +769,7 @@
      "price_try": 673.2,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -777,7 +789,7 @@
      "price_try": 519.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -789,7 +801,7 @@
      "price_try": 489.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -801,7 +813,7 @@
      "price_try": 556.35,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -813,7 +825,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -825,7 +837,7 @@
      "price_try": 612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -837,7 +849,7 @@
      "price_try": 622.41,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -849,7 +861,7 @@
      "price_try": 624.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -862,7 +874,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-07T13:17:32+00:00",
-     "stale": false
+     "stale": true
     }
    ]
   },
@@ -882,7 +894,7 @@
      "status": "in_stock",
      "note": "",
      "checked_at": "2026-12-07T13:17:32+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "3DCim",
@@ -893,7 +905,7 @@
      "price_try": 997.45,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -905,7 +917,7 @@
      "price_try": 1002.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -914,10 +926,10 @@
      "seller": "",
      "title": "Bambu Lab PLA Basic-Black 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-pla-basic-black-1kg-filament",
-     "price_try": 886.78,
+     "price_try": 892.7,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -926,10 +938,10 @@
      "seller": "",
      "title": "Bambu PLA Pure-Absolute Black- with Bambu Reusable Spool 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-pla-pure-absolute-black-with-bambu-reusable-spool-1kg-filament",
-     "price_try": 1064.13,
+     "price_try": 1071.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -941,7 +953,7 @@
      "price_try": 1135.21,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -958,10 +970,10 @@
      "seller": "",
      "title": "Bambu Lab PLA Basic-Black (Refill) 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-pla-basic-black-refill-1kg-filament",
-     "price_try": 753.76,
+     "price_try": 758.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -970,10 +982,10 @@
      "seller": "",
      "title": "Bambu PLA Pure-Absolute Black Refill 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-pla-pure-absolute-black-refill-1kg-filament",
-     "price_try": 886.78,
+     "price_try": 892.7,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -985,7 +997,7 @@
      "price_try": 1135.21,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -997,7 +1009,7 @@
      "price_try": 1183.93,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -1017,7 +1029,7 @@
      "price_try": 997.45,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1026,10 +1038,10 @@
      "seller": "",
      "title": "Bambu Lab PLA Basic-Jade White 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-pla-basic-jade-white-1kg-filament",
-     "price_try": 886.78,
+     "price_try": 892.7,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1038,10 +1050,10 @@
      "seller": "",
      "title": "Bambu PLA Pure-Pure White- with Bambu Reusable Spool 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-pla-pure-pure-white-with-bambu-reusable-spool-1kg-filament",
-     "price_try": 1064.13,
+     "price_try": 1071.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -1058,10 +1070,10 @@
      "seller": "",
      "title": "Bambu Lab PLA Basic-Jade White (Refill) 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-pla-basic-jade-white-refill-1kg-filament",
-     "price_try": 753.76,
+     "price_try": 758.8,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1070,10 +1082,10 @@
      "seller": "",
      "title": "Bambu PLA Pure-Pure White Refill 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-pla-pure-pure-white-refill-1kg-filament",
-     "price_try": 886.78,
+     "price_try": 892.7,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -1090,10 +1102,10 @@
      "seller": "",
      "title": "Bambu PETG Basic-Black 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-petg-basic-black-1kg-filament",
-     "price_try": 886.78,
+     "price_try": 892.7,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1105,7 +1117,7 @@
      "price_try": 979.59,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1114,10 +1126,10 @@
      "seller": "",
      "title": "Bambu Lab PETG Basic-Black 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-petg-basic-black-1kg-filament",
-     "price_try": 1141.06,
+     "price_try": 1148.68,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -1134,10 +1146,10 @@
      "seller": "",
      "title": "Bambu PETG Basic-Black Refill 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-petg-basic-black-refill-1kg-filament",
-     "price_try": 753.76,
+     "price_try": 758.8,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1146,10 +1158,10 @@
      "seller": "",
      "title": "Bambu Lab PETG Basic-Black (Refill) 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-petg-basic-black-refill-1kg-filament",
-     "price_try": 938.98,
+     "price_try": 945.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1158,10 +1170,10 @@
      "seller": "",
      "title": "Bambu Lab PETG HF-Black (Refill) 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-petg-hf-black-refill-1kg-filament",
-     "price_try": 1019.76,
+     "price_try": 1026.57,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -1178,10 +1190,10 @@
      "seller": "",
      "title": "Bambu PETG Basic-White- with Bambu Reusable Spool 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-petg-basic-white-with-bambu-reusable-spool-1kg-filament",
-     "price_try": 886.78,
+     "price_try": 892.7,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1193,7 +1205,7 @@
      "price_try": 979.59,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1202,10 +1214,10 @@
      "seller": "",
      "title": "Bambu Lab PETG Basic-White 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-petg-basic-white-1kg-filament",
-     "price_try": 1141.06,
+     "price_try": 1148.68,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -1222,10 +1234,10 @@
      "seller": "",
      "title": "Bambu PETG Basic-White Refill 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-petg-basic-white-refill-1kg-filament",
-     "price_try": 753.76,
+     "price_try": 758.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1234,10 +1246,10 @@
      "seller": "",
      "title": "Bambu Lab PETG Basic-White (Refill) 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-petg-basic-white-refill-1kg-filament",
-     "price_try": 938.98,
+     "price_try": 945.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     },
     {
@@ -1246,10 +1258,10 @@
      "seller": "",
      "title": "Bambu Lab PETG HF-White (Refill) 1Kg Filament",
      "url": "https://store.metatechtr.com/bambu-lab-petg-hf-white-refill-1kg-filament",
-     "price_try": 1019.76,
+     "price_try": 1026.57,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-07T13:17:32+00:00",
+     "checked_at": "2026-12-07T15:04:23+00:00",
      "stale": false
     }
    ]
@@ -1299,7 +1311,7 @@
    },
    {
     "name": "Robolink Market",
-    "offers": 13
+    "offers": 14
    },
    {
     "name": "Robotistan",
@@ -1307,7 +1319,7 @@
    },
    {
     "name": "Robotzade",
-    "offers": 9
+    "offers": 3
    }
   ],
   "not_covered": [
