@@ -1,48 +1,6 @@
 {
  "robotistan": {
-  "urls": [
-   "https://www.robotistan.com/tinylab-3d-285-mm-siyah-pla-filament",
-   "https://www.robotistan.com/tinylab-3d-285-mm-black-pla-filament",
-   "https://www.robotistan.com/tinylab-3d-285-mm-beyaz-pla-filament",
-   "https://www.robotistan.com/tinylab-3d-285-mm-white-pla-filament",
-   "https://www.robotistan.com/esun-175-mm-soguk-beyaz-pla-filament-cold-white",
-   "https://www.robotistan.com/tinylab-3d-285-mm-cold-white-pla-filament",
-   "https://www.robotistan.com/abg-175-mm-beyaz-pla-filament",
-   "https://www.robotistan.com/abg-175-mm-white-pla-filament",
-   "https://www.robotistan.com/abg-175-mm-siyah-pla-filament",
-   "https://www.robotistan.com/abg-175-mm-black-pla-filament",
-   "https://www.robotistan.com/tinylab-3d-175-mm-beyaz-pla-filament-500-gr",
-   "https://www.robotistan.com/tinylab-3d-175-mm-white-pla-filament-500-gr",
-   "https://www.robotistan.com/esun-black-pla-filament-1",
-   "https://www.robotistan.com/basf-pla-beyaz-filament-175",
-   "https://www.robotistan.com/basf-ultrafuse-pla-white-175",
-   "https://www.robotistan.com/basf-ultrafuse-siyah-pla-285",
-   "https://www.robotistan.com/basf-ultrafuse-pla-black-285",
-   "https://www.robotistan.com/basf-ultrafuse-pla-pro-siyah",
-   "https://www.robotistan.com/basf-ultrafuse-pla-pro-black",
-   "https://www.robotistan.com/abg-175mm-siyah-petg-filament",
-   "https://www.robotistan.com/abg-175mm-black-petg-filament",
-   "https://www.robotistan.com/porima-3d-175-mm-pla-filament-beyaz",
-   "https://www.robotistan.com/porima-3d-175-mm-pla-filament-white",
-   "https://www.robotistan.com/porima-3d-175-mm-pla-filament-siyah",
-   "https://www.robotistan.com/porima-3d-175-mm-pla-filament-black",
-   "https://www.robotistan.com/microzey-pro-pla-beyaz-175mm",
-   "https://www.robotistan.com/microzey-pro-pla-white-175mm-3d-filament",
-   "https://www.robotistan.com/microzey-pro-pla-siyah-1",
-   "https://www.robotistan.com/microzey-pro-pla-black-175mm-3d-filament",
-   "https://www.robotistan.com/microzey-s-pla-white-175mm-3d-fast-filament",
-   "https://www.robotistan.com/microzey-s-pla-black-175mm-3d-fast-filament",
-   "https://www.robotistan.com/porima-175mm-petg-filament-beyaz",
-   "https://www.robotistan.com/porima-175mm-petg-filament-white-en",
-   "https://www.robotistan.com/bedrock-ultrafuse-pla-beyaz-filament-175mm-750-gr",
-   "https://www.robotistan.com/bedrock-ultrafuse-pla-white-filament-175mm-750g-en",
-   "https://www.robotistan.com/bedrock-ultrafuse-pla-siyah-filament-175mm-750-gr",
-   "https://www.robotistan.com/bedrock-ultrafuse-pla-black-filament-175mm-750g",
-   "https://www.robotistan.com/bedrock-ultrafuse-pla-siyah-filament-285mm-750-gr",
-   "https://www.robotistan.com/bedrock-ultrafuse-pla-siyah-filament-285mm-750gr-en",
-   "https://www.robotistan.com/bedrock-ultrafuse-pla-pro1-siyah-filament-175mm",
-   "https://www.robotistan.com/bedrock-ultrafuse-pla-pro1-black-filament-175mm-en"
-  ],
+  "urls": [],
   "skip": [
    "https://www.robotistan.com/basf-ultrafuse-pla-black-filament",
    "https://www.robotistan.com/basf-ultrafuse-pla-siyah-filament",
@@ -443,7 +401,7 @@
    "https://www.filamentmarketim.com/sunlu-filadryer-sp2-filament-saklama-kutusu-2x-pla-2.0-siyah-hediyeli",
    "https://www.filamentmarketim.com/sunlu-pla-carbon-fiber-filament-siyah"
   ],
-  "discovered_at": "2026-12-17T10:42:54+00:00"
+  "discovered_at": "2026-12-17T11:37:53+00:00"
  },
  "makerpazar": {
   "urls": [],
@@ -452,7 +410,7 @@
    "https://makerpazar.com/elegoo-pla-cf-karbon-fiber-filament-siyah-1-75mm-1-kg",
    "https://makerpazar.com/flashforge-hs-petg-beyaz-filament-1kg-1-75mm"
   ],
-  "discovered_at": "2026-12-17T10:42:54+00:00"
+  "discovered_at": "2026-12-17T11:37:53+00:00"
  },
  "matersan": {
   "urls": [
