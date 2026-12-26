@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-26T12:49:38+00:00",
+ "collected_at": "2026-12-26T17:59:02+00:00",
  "rate": {
   "usd_try": 51.6175,
   "source": "Truncgil Finans",
-  "at": "2026-12-26T12:52:44+00:00"
+  "at": "2026-12-26T18:02:44+00:00"
  },
  "models": [
   {
@@ -21,7 +21,7 @@
      "price_try": 630.36,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -33,7 +33,7 @@
      "price_try": 655.2,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -45,7 +45,7 @@
      "price_try": 657.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -57,7 +57,7 @@
      "price_try": 750.38,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -77,7 +77,7 @@
      "price_try": 630.36,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -89,7 +89,7 @@
      "price_try": 655.2,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -101,7 +101,7 @@
      "price_try": 657.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -113,7 +113,7 @@
      "price_try": 750.38,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -133,7 +133,7 @@
      "price_try": 696.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -145,7 +145,19 @@
      "price_try": 747.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
+     "stale": false
+    },
+    {
+     "store": "Robotzade",
+     "store_id": "robotzade",
+     "seller": "",
+     "title": "eSUN PETG Basic Filament Siyah 1.75mm 1Kg",
+     "url": "https://www.robotzade.com/urun/esun-petg-basic-filament-siyah-1-75mm-1kg",
+     "price_try": 748.8,
+     "status": "out_of_stock",
+     "note": "",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -158,7 +170,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-26T12:49:38+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "Robolink Market",
@@ -169,7 +181,7 @@
      "price_try": 865.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -181,7 +193,7 @@
      "price_try": 866.03,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -201,7 +213,7 @@
      "price_try": 696.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -213,7 +225,19 @@
      "price_try": 747.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
+     "stale": false
+    },
+    {
+     "store": "Robotzade",
+     "store_id": "robotzade",
+     "seller": "",
+     "title": "eSUN PETG Basic Filament Beyaz 1.75mm 1Kg",
+     "url": "https://www.robotzade.com/urun/esun-petg-basic-filament-beyaz-1-75mm-1kg",
+     "price_try": 748.8,
+     "status": "out_of_stock",
+     "note": "",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -226,7 +250,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-26T12:49:38+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "3DCim",
@@ -237,7 +261,7 @@
      "price_try": 866.03,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -249,7 +273,7 @@
      "price_try": 1035.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -281,7 +305,7 @@
      "price_try": 494.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -293,7 +317,7 @@
      "price_try": 499.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -305,7 +329,7 @@
      "price_try": 588.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -317,7 +341,7 @@
      "price_try": 618.59,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -349,7 +373,7 @@
      "price_try": 494.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -361,7 +385,7 @@
      "price_try": 567.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -373,7 +397,7 @@
      "price_try": 613.44,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -385,7 +409,7 @@
      "price_try": 618.59,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -405,7 +429,7 @@
      "price_try": 643.61,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -417,7 +441,7 @@
      "price_try": 664.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -437,7 +461,7 @@
      "price_try": 643.61,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -449,7 +473,7 @@
      "price_try": 664.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -469,7 +493,7 @@
      "price_try": 612.01,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -481,7 +505,7 @@
      "price_try": 813.97,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -501,7 +525,7 @@
      "price_try": 813.97,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -513,7 +537,7 @@
      "price_try": 612.01,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -533,7 +557,7 @@
      "price_try": 673.06,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -553,7 +577,7 @@
      "price_try": 673.06,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -565,7 +589,7 @@
      "price_try": 857.27,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -585,7 +609,7 @@
      "price_try": 813.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -598,7 +622,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-26T12:49:38+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "Matersan",
@@ -621,7 +645,7 @@
      "price_try": 741.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -641,7 +665,7 @@
      "price_try": 741.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -653,7 +677,7 @@
      "price_try": 813.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -666,7 +690,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-26T12:49:38+00:00",
-     "stale": false
+     "stale": true
     },
     {
      "store": "Matersan",
@@ -697,7 +721,7 @@
      "price_try": 606.22,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -709,7 +733,7 @@
      "price_try": 494.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -721,7 +745,7 @@
      "price_try": 541.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -745,7 +769,7 @@
      "price_try": 618.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -757,7 +781,7 @@
      "price_try": 633.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -770,7 +794,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-26T12:49:38+00:00",
-     "stale": false
+     "stale": true
     }
    ]
   },
@@ -789,7 +813,7 @@
      "price_try": 526.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -801,7 +825,7 @@
      "price_try": 494.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -825,7 +849,7 @@
      "price_try": 606.22,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -837,7 +861,7 @@
      "price_try": 618.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -849,7 +873,7 @@
      "price_try": 628.86,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -861,7 +885,7 @@
      "price_try": 633.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -874,7 +898,7 @@
      "status": "out_of_stock",
      "note": "",
      "checked_at": "2026-12-26T12:49:38+00:00",
-     "stale": false
+     "stale": true
     }
    ]
   },
@@ -893,7 +917,7 @@
      "price_try": 889.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -905,7 +929,7 @@
      "price_try": 998.4,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -917,7 +941,7 @@
      "price_try": 1015.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -929,7 +953,7 @@
      "price_try": 1067.78,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -941,7 +965,7 @@
      "price_try": 871.17,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -953,7 +977,7 @@
      "price_try": 1007.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -965,7 +989,7 @@
      "price_try": 1146.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -985,7 +1009,7 @@
      "price_try": 756.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -997,7 +1021,7 @@
      "price_try": 889.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1009,7 +1033,7 @@
      "price_try": 1146.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1021,7 +1045,7 @@
      "price_try": 1195.54,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -1041,7 +1065,7 @@
      "price_try": 889.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1053,7 +1077,7 @@
      "price_try": 1007.79,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1065,7 +1089,7 @@
      "price_try": 1067.78,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1077,7 +1101,7 @@
      "price_try": 871.17,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -1097,7 +1121,7 @@
      "price_try": 756.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1109,7 +1133,7 @@
      "price_try": 889.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -1129,7 +1153,7 @@
      "price_try": 889.82,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1141,7 +1165,7 @@
      "price_try": 989.74,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1153,7 +1177,7 @@
      "price_try": 1144.96,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -1173,7 +1197,7 @@
      "price_try": 756.34,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1185,7 +1209,7 @@
      "price_try": 942.19,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1197,7 +1221,7 @@
      "price_try": 1023.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -1217,7 +1241,7 @@
      "price_try": 889.82,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1229,7 +1253,7 @@
      "price_try": 989.74,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1241,7 +1265,7 @@
      "price_try": 1144.96,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -1261,7 +1285,7 @@
      "price_try": 756.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1273,7 +1297,7 @@
      "price_try": 942.19,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     },
     {
@@ -1285,7 +1309,7 @@
      "price_try": 1023.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-26T12:49:38+00:00",
+     "checked_at": "2026-12-26T17:59:02+00:00",
      "stale": false
     }
    ]
@@ -1339,7 +1363,7 @@
    },
    {
     "name": "Robotzade",
-    "offers": 9
+    "offers": 5
    }
   ],
   "not_covered": [
