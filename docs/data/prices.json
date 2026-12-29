@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-28T18:53:05+00:00",
+ "collected_at": "2026-12-29T02:18:19+00:00",
  "rate": {
-  "usd_try": 51.6439,
+  "usd_try": 51.6708,
   "source": "Truncgil Finans",
-  "at": "2026-12-28T18:53:55+00:00"
+  "at": "2026-12-29T02:19:18+00:00"
  },
  "models": [
   {
@@ -21,7 +21,7 @@
      "price_try": 631.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -33,7 +33,7 @@
      "price_try": 655.2,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -45,7 +45,7 @@
      "price_try": 750.38,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -54,10 +54,10 @@
      "seller": "",
      "title": "Esun PLA Basic Filament Black 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/esun-pla-basic-filament-siyah-175mm-1000gr",
-     "price_try": 657.0,
+     "price_try": 658.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -77,7 +77,7 @@
      "price_try": 631.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -89,7 +89,7 @@
      "price_try": 655.2,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -98,10 +98,10 @@
      "seller": "",
      "title": "Esun PLA Basic Filament White 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/esun-pla-basic-filament-beyaz-175mm-1000gr",
-     "price_try": 657.0,
+     "price_try": 658.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -113,7 +113,7 @@
      "price_try": 750.38,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -130,10 +130,10 @@
      "seller": "",
      "title": "Esun PETG Basic Filament Siyah 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/esun-petg-basic-siyah",
-     "price_try": 696.0,
+     "price_try": 697.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -145,7 +145,7 @@
      "price_try": 748.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -157,7 +157,7 @@
      "price_try": 748.93,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -166,10 +166,10 @@
      "seller": "",
      "title": "Esun PETG Filament Siyah 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/esun-petg-filament-siyah-175mm-1000gr",
-     "price_try": 865.5,
+     "price_try": 867.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -181,7 +181,7 @@
      "price_try": 867.73,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -198,10 +198,10 @@
      "seller": "",
      "title": "Esun PETG Basic Filament Beyaz 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/esun-petg-basic-beyaz",
-     "price_try": 696.0,
+     "price_try": 697.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -213,7 +213,7 @@
      "price_try": 748.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -225,7 +225,7 @@
      "price_try": 748.93,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -237,7 +237,7 @@
      "price_try": 867.73,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -246,10 +246,10 @@
      "seller": "",
      "title": "Esun PETG Filament Beyaz 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/esun-petg-filament-beyaz-175mm-1000gr",
-     "price_try": 1035.0,
+     "price_try": 1036.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -269,7 +269,7 @@
      "price_try": 585.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -281,7 +281,7 @@
      "price_try": 494.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -293,7 +293,7 @@
      "price_try": 499.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -302,10 +302,10 @@
      "seller": "",
      "title": "Elegoo PLA Filament Siyah 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/elegoo-pla-filament-siyah-175mm-1000gr",
-     "price_try": 588.0,
+     "price_try": 589.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -317,7 +317,7 @@
      "price_try": 619.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -337,7 +337,7 @@
      "price_try": 585.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -349,7 +349,7 @@
      "price_try": 494.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -358,10 +358,10 @@
      "seller": "",
      "title": "Elegoo PLA Filament Beyaz 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/elegoo-pla-filament-beyaz-175mm-1000gr",
-     "price_try": 567.0,
+     "price_try": 568.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -373,7 +373,7 @@
      "price_try": 614.64,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -385,7 +385,7 @@
      "price_try": 619.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -405,7 +405,7 @@
      "price_try": 643.61,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -414,10 +414,10 @@
      "seller": "",
      "title": "Sunlu PLA Filament Black 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/sunlu-pla-filament-black-175mm-1000gr",
-     "price_try": 657.0,
+     "price_try": 658.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -429,7 +429,7 @@
      "price_try": 666.3,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -449,7 +449,7 @@
      "price_try": 643.61,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -461,7 +461,7 @@
      "price_try": 666.3,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -470,10 +470,10 @@
      "seller": "",
      "title": "Sunlu PLA Filament White 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/sunlu-pla-filament-white-175mm-1000gr",
-     "price_try": 657.0,
+     "price_try": 658.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -493,7 +493,7 @@
      "price_try": 813.97,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -505,7 +505,7 @@
      "price_try": 612.01,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -525,7 +525,7 @@
      "price_try": 813.97,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -537,7 +537,7 @@
      "price_try": 612.01,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -557,7 +557,7 @@
      "price_try": 673.06,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -577,7 +577,7 @@
      "price_try": 673.06,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -589,7 +589,7 @@
      "price_try": 857.27,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -609,7 +609,7 @@
      "price_try": 815.42,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -621,7 +621,7 @@
      "price_try": 624.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -633,7 +633,7 @@
      "price_try": 645.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -645,7 +645,7 @@
      "price_try": 741.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -665,7 +665,7 @@
      "price_try": 815.42,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -677,7 +677,7 @@
      "price_try": 624.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -689,7 +689,7 @@
      "price_try": 645.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -701,7 +701,7 @@
      "price_try": 741.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -721,7 +721,7 @@
      "price_try": 607.41,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -733,7 +733,7 @@
      "price_try": 494.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -742,10 +742,10 @@
      "seller": "",
      "title": "Creality Soleyin Basic PETG Black Filament 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/creality-soleyin-basic-petg-black-filament-175mm-1000gr",
-     "price_try": 541.5,
+     "price_try": 543.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -757,7 +757,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -769,7 +769,7 @@
      "price_try": 618.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -778,10 +778,10 @@
      "seller": "",
      "title": "Creality CR-PETG Siyah Filament 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/creality-cr-petg-siyah-filament-175mm-1000gr",
-     "price_try": 633.0,
+     "price_try": 634.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -793,7 +793,7 @@
      "price_try": 686.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -813,7 +813,7 @@
      "price_try": 526.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -825,7 +825,7 @@
      "price_try": 494.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -837,7 +837,7 @@
      "price_try": 600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -849,7 +849,7 @@
      "price_try": 607.41,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -861,7 +861,7 @@
      "price_try": 618.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -873,7 +873,7 @@
      "price_try": 630.09,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -882,10 +882,10 @@
      "seller": "",
      "title": "Creality CR-PETG Beyaz Filament 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/creality-cr-petg-beyaz-filament-175mm-1000gr",
-     "price_try": 633.0,
+     "price_try": 634.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -897,7 +897,7 @@
      "price_try": 686.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -917,7 +917,7 @@
      "price_try": 889.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -929,7 +929,7 @@
      "price_try": 998.4,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -938,10 +938,10 @@
      "seller": "",
      "title": "Bambu Lab PLA Basic Filament Black 1.75mm 1000gr",
      "url": "https://www.robolinkmarket.com/bambu-lab-pla-basic-filament-siyah-175mm-1000gr",
-     "price_try": 1015.5,
+     "price_try": 1017.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -953,7 +953,7 @@
      "price_try": 1067.78,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -965,7 +965,7 @@
      "price_try": 871.17,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -977,7 +977,7 @@
      "price_try": 1009.77,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -989,7 +989,7 @@
      "price_try": 1149.22,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -1009,7 +1009,7 @@
      "price_try": 756.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1021,7 +1021,7 @@
      "price_try": 889.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1033,7 +1033,7 @@
      "price_try": 1149.22,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1045,7 +1045,7 @@
      "price_try": 1195.54,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -1065,7 +1065,7 @@
      "price_try": 889.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1077,7 +1077,7 @@
      "price_try": 1009.77,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1089,7 +1089,7 @@
      "price_try": 1067.78,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1101,7 +1101,7 @@
      "price_try": 871.17,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -1121,7 +1121,7 @@
      "price_try": 756.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1133,7 +1133,7 @@
      "price_try": 889.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -1153,7 +1153,7 @@
      "price_try": 889.82,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1165,7 +1165,7 @@
      "price_try": 991.69,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1177,7 +1177,7 @@
      "price_try": 1144.96,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -1197,7 +1197,7 @@
      "price_try": 756.34,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1209,7 +1209,7 @@
      "price_try": 942.19,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1221,7 +1221,7 @@
      "price_try": 1023.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -1241,7 +1241,7 @@
      "price_try": 889.82,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1253,7 +1253,7 @@
      "price_try": 991.69,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1265,7 +1265,7 @@
      "price_try": 1144.96,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
@@ -1285,7 +1285,7 @@
      "price_try": 756.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1297,7 +1297,7 @@
      "price_try": 942.19,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     },
     {
@@ -1309,7 +1309,7 @@
      "price_try": 1023.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-28T18:53:05+00:00",
+     "checked_at": "2026-12-29T02:18:19+00:00",
      "stale": false
     }
    ]
